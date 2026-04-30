@@ -1,9 +1,7 @@
 #include "control.h"
 
 void Set_S_shaped(S_value *s)
-{
-	memset(s,0,sizeof(S_value));//清零数组
-	
+{ 
 	uint32_t S_acc_dec = (uint32_t)s -> S_Total * (1 - s -> k) / 2;//加减速阶段的步数
 	float T_1245 = (float)S_acc_dec / s -> Vmax;      		       //各个阶段时间
 	s -> Jeck = s -> Vmax / (T_1245 * T_1245);     	               //加加速度
@@ -68,5 +66,4 @@ uint32_t Run_S_shaped(S_value *s)
 		s -> v[4] = s -> v[3] -  s -> Amax * s -> tt[4] + s -> Jeck * s -> tt[4] *  s -> tt[4] / 2;//计算当前频率
 		return (uint32_t)s -> v[4];
 	}
-	return 120000000;
 } 

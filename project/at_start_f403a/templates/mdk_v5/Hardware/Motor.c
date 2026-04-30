@@ -29,6 +29,10 @@ void Motor_SetDirection(uint8_t dir)
 
 void Motor_SetFreq(uint32_t freq)
 {
+    if(freq <= 2000)
+    {
+        freq = 2000;
+    }
     uint32_t psc = 0;
     uint32_t arr = (240000000 / freq) - 1;
 

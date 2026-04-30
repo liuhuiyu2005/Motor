@@ -38,6 +38,7 @@
 .\objects\main.o: ..\..\..\at32f403a_407_board\at32f403a_407_board.h
 .\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\objects\main.o: ..\src\main.h
+.\objects\main.o: ..\inc\at32f403a_407_clock.h
 .\objects\main.o: .\Hardware\SPI.h
 .\objects\main.o: .\Hardware\MT6816.h
 .\objects\main.o: .\Hardware\Motor.h
